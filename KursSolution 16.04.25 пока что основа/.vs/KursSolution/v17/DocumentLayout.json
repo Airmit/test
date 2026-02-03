@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{957D2DB9-5B82-49D2-B76E-A780755EAAB6}|KursWpfApp\\KursWpfApp.csproj|c:\\users\\user-ivc\\desktop\\kurssolution\\kurswpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{957D2DB9-5B82-49D2-B76E-A780755EAAB6}|KursWpfApp\\KursWpfApp.csproj|solutionrelative:kurswpfapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{957D2DB9-5B82-49D2-B76E-A780755EAAB6}|KursWpfApp\\KursWpfApp.csproj|C:\\Users\\user-IVC\\Desktop\\KursSolution\\kurswpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{957D2DB9-5B82-49D2-B76E-A780755EAAB6}|KursWpfApp\\KursWpfApp.csproj|solutionrelative:kurswpfapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2816F339-A093-4379-AFA9-03FE1060DE12}|TestProject1\\TestProject1.csproj|c:\\users\\user-ivc\\desktop\\kurssolution\\testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2816F339-A093-4379-AFA9-03FE1060DE12}|TestProject1\\TestProject1.csproj|solutionrelative:testproject1\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27B82D5E-C450-43FF-81CF-EBD1415AFD4F}|KursLibrary\\KursLibrary.csproj|C:\\Users\\user-IVC\\Desktop\\KursSolution\\kurslibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27B82D5E-C450-43FF-81CF-EBD1415AFD4F}|KursLibrary\\KursLibrary.csproj|solutionrelative:kurslibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\TestProject1\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TestProject1\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\TestProject1\\UnitTest1.cs",
+              "RelativeToolTip": "TestProject1\\UnitTest1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T09:11:23.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\KursWpfApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KursWpfApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\KursWpfApp\\MainWindow.xaml",
+              "RelativeToolTip": "KursWpfApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-07T08:55:58.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\KursWpfApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KursWpfApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\KursWpfApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KursWpfApp\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAiwA4AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T08:55:58.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\KursLibrary\\Class1.cs",
+              "RelativeDocumentMoniker": "KursLibrary\\Class1.cs",
+              "ToolTip": "C:\\Users\\user-IVC\\Desktop\\KursSolution\\KursLibrary\\Class1.cs",
+              "RelativeToolTip": "KursLibrary\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-07T08:55:21.774Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

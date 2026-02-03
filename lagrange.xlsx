@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+          xmlns:o="urn:schemas-microsoft-com:office:office"
+          xmlns:x="urn:schemas-microsoft-com:office:excel"
+          xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+          xmlns:html="http://www.w3.org/TR/REC-html40">
+  <Worksheet ss:Name="Лагранж">
+    <Table>
+      <Row>
+        <Cell><Data ss:Type="String">X</Data></Cell>
+        <Cell><Data ss:Type="String">Y</Data></Cell>
+        <Cell><Data ss:Type="String">x =</Data></Cell>
+        <Cell><Data ss:Type="Number">3</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">1</Data></Cell>
+        <Cell><Data ss:Type="Number">2</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">2</Data></Cell>
+        <Cell><Data ss:Type="Number">3</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">4</Data></Cell>
+        <Cell><Data ss:Type="Number">5</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">5</Data></Cell>
+        <Cell><Data ss:Type="Number">7</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">Член Лагранжа</Data></Cell>
+        <Cell><Data ss:Type="String">Формула</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">=B2*PRODUCT((D$1-A$2:A$5)/(A2-A$2:A$5)/(A2<>A$2:A$5))</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">=B3*PRODUCT((D$1-A$2:A$5)/(A3-A$2:A$5)/(A3<>A$2:A$5))</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">=B4*PRODUCT((D$1-A$2:A$5)/(A4-A$2:A$5)/(A4<>A$2:A$5))</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">=B5*PRODUCT((D$1-A$2:A$5)/(A5-A$2:A$5)/(A5<>A$2:A$5))</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">Итого (значение P(x)):</Data></Cell>
+        <Cell><Data ss:Type="Number">=SUM(A7:A10)</Data></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+</Workbook>

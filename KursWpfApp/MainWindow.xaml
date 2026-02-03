@@ -1,0 +1,116 @@
+﻿<Window x:Class="KursWpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KursWpfApp"
+        mc:Ignorable="d"
+    Title="Управление массивами" Height="750" Width="1200"
+        FontFamily="Segoe UI" FontSize="14">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="Управление массивами A и B" 
+                   FontSize="18" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+        <!-- Панель ввода для массива A -->
+        <GroupBox Grid.Row="1" Header="Параметры массива A" Margin="0,0,0,10">
+            <StackPanel Orientation="Horizontal">
+                <StackPanel Margin="5">
+                    <TextBlock Text="xmin:" Margin="0,0,0,5"/>
+                    <TextBox x:Name="XminTextBox" Width="80" Text="0,5"/>
+                </StackPanel>
+                <StackPanel Margin="5">
+                    <TextBlock Text="xmax:" Margin="0,0,0,5"/>
+                    <TextBox x:Name="XmaxTextBox" Width="80" Text="0,6"/>
+                </StackPanel>
+                <StackPanel Margin="5">
+                    <TextBlock Text="Шаг (h):" Margin="0,0,0,5"/>
+                    <TextBox x:Name="HTextBox" Width="80" Text="0,02"/>
+                </StackPanel>
+                <StackPanel Margin="5">
+                    <TextBlock Text="Точность (ε):" Margin="0,0,0,5"/>
+                    <TextBox x:Name="EpsTextBox" Width="80" Text="0,001"/>
+                </StackPanel>
+            </StackPanel>
+        </GroupBox>
+
+        <!-- Панель ввода для массива B -->
+        <GroupBox Grid.Row="2" Header="Параметры массива B" Margin="0,0,0,10">
+            <StackPanel Orientation="Horizontal">
+                <StackPanel Margin="5">
+                    <TextBlock Text="Минимум:" Margin="0,0,0,5"/>
+                    <TextBox x:Name="BminTextBox" Width="80" Text="0"/>
+                </StackPanel>
+                <StackPanel Margin="5">
+                    <TextBlock Text="Максимум:" Margin="0,0,0,5"/>
+                    <TextBox x:Name="BmaxTextBox" Width="80" Text="100"/>
+                </StackPanel>
+                <StackPanel Margin="5">
+                    <TextBlock Text="Размер (n x n):" Margin="0,0,0,5"/>
+                    <TextBox x:Name="SizeBTextBox" Width="80" Text="5"/>
+                </StackPanel>
+                <Button x:Name="GenerateButton" Content="Сгенерировать" 
+                        Click="GenerateButton_Click" Width="100" Margin="20,0,0,0"/>
+            </StackPanel>
+        </GroupBox>
+
+        <!-- Вывод массивов -->
+        <Grid Grid.Row="3">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Массив A -->
+            <StackPanel Margin="0,0,5,0">
+                <TextBlock Text="Массив A:" FontWeight="Bold" Margin="0,0,0,5"/>
+                <ListBox x:Name="ArrayAListBox" Height="300" 
+                         ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+            </StackPanel>
+
+            <!-- Массив B -->
+            <StackPanel Grid.Column="1" Margin="5,0,5,0">
+                <TextBlock Text="Массив B:" FontWeight="Bold" Margin="0,0,0,5"/>
+                <DataGrid x:Name="ArrayBDataGrid" Height="300"
+                          AutoGenerateColumns="True"
+                          CanUserAddRows="False" CanUserDeleteRows="False"/>
+            </StackPanel>
+
+            <!-- Транспонированный массив B -->
+            <StackPanel Grid.Column="2" Margin="5,0,5,0">
+                <TextBlock Text="Массив Bᵀ:" FontWeight="Bold" Margin="0,0,0,5"/>
+                <DataGrid x:Name="TransposedBDataGrid" Height="300"
+                          AutoGenerateColumns="True"
+                          CanUserAddRows="False" CanUserDeleteRows="False"/>
+            </StackPanel>
+
+            <!-- Массив C -->
+            <StackPanel Grid.Column="3" Margin="5,0,0,0">
+                <TextBlock Text="Массив C:" FontWeight="Bold" Margin="0,0,0,5"/>
+                <ListBox x:Name="ArrayCListBox" Height="300" 
+                         ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+            </StackPanel>
+        </Grid>
+        <Button Content="Перейти к MassivY" 
+                HorizontalAlignment="Left" 
+                VerticalAlignment="Bottom" 
+                Margin="1001,0,0,71" Click="OpenMassivY_Click"/>
+        <Button Content="справка" Margin="4,0,0,64"
+                HorizontalAlignment="Left" 
+                VerticalAlignment="Bottom"
+                Click="HelpButton_Click"/>
+
+    </Grid>
+</Window>

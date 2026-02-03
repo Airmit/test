@@ -1,0 +1,141 @@
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\bin\Debug\KursWpfApp.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\bin\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\bin\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\MainWindow.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\App.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.lref
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\MainWindow.baml
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.g.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.Properties.Resources.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.csproj.GenerateResource.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursWpfApp\obj\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\bin\Debug\KursWpfApp.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\bin\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\bin\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\MainWindow.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\App.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.lref
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\MainWindow.baml
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.g.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.Properties.Resources.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.csproj.GenerateResource.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursWpfApp\obj\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\KursWpfApp.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\MainWindow.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\App.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.lref
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\MainWindow.baml
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.g.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.Properties.Resources.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.GenerateResource.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursWpfApp\obj\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\MainWindow.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\App.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.lref
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\KursWpfApp.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\MainWindow.baml
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.g.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.Properties.Resources.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.GenerateResource.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа — копия\KursWpfApp\obj\Debug\KursWpfApp.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\KursWpfApp.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\MainWindow.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\App.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.lref
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\MainWindow.baml
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.g.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.Properties.Resources.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.csproj.GenerateResource.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursWpfApp\obj\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursWpfApp.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\MainWindow.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\App.g.cs
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.lref
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\MainWindow.baml
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.g.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.Properties.Resources.resources
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.GenerateResource.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursWpfApp.exe.config
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursWpfApp.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\MainWindow.g.cs
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\App.g.cs
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp_MarkupCompile.lref
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\MainWindow.baml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.g.resources
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.Properties.Resources.resources
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.GenerateResource.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.exe
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\KursWpfApp\obj\Debug\KursWpfApp.pdb

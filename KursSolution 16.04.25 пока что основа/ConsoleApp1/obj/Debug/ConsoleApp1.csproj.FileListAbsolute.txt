@@ -1,0 +1,60 @@
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursSolution 16.04.25 пока что основа\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

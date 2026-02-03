@@ -1,0 +1,21 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=HelpAlfa.chm
+Contents file=C:\Users\Гоша\OneDrive\Desktop\савина\курсач\Руководство пользователя\Table of Contents.hhc
+Display compile progress=No
+Index file=Index.hhk
+Language=0x419 Русский (Россия)
+
+
+[FILES]
+c1.html
+c2.html
+c3.1.html
+c3.2.html
+c3.3.html
+c4.1.html
+c4.2.html
+c5.html
+
+[INFOTYPES]
+

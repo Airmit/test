@@ -1,0 +1,106 @@
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 — копия\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 04.03.25 основа копия(2)\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\савина\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.dll
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.pdb
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.xml
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.pdb
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.xml
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibr.8342680D.Up2Date
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.dll
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.dll
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.dll
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.xml
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.xml
+C:\Users\user-IVC\Desktop\ZAK\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 16.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\LiveCharts.Wpf.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution 28.04.25 пока что основа\KursLibrary\obj\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\KursLibrary.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\LiveCharts.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\LiveCharts.Wpf.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\OxyPlot.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\OxyPlot.Wpf.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\LiveCharts.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\LiveCharts.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\LiveCharts.Wpf.pdb
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\LiveCharts.Wpf.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\OxyPlot.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\OxyPlot.Wpf.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\bin\Debug\OxyPlot.Wpf.Shared.xml
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\obj\Debug\KursLibrary.csproj.AssemblyReference.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\obj\Debug\KursLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\obj\Debug\KursLibrary.csproj.CopyComplete
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\obj\Debug\KursLibrary.dll
+C:\Users\Гоша\OneDrive\Desktop\KursSolution_osnova\KursLibrary\obj\Debug\KursLibrary.pdb
